@@ -14,7 +14,7 @@ into an agent (the harness), AI safety, and post-training. Material is added her
 | | 3. The Evolution of AI Benchmarking | [slides](lectures/Lecture3_The_Evolution_of_AI_Benchmarking.pdf) |
 | 2. Harness design | 4. Foundations of Agent Harnesses | [slides](lectures/Lecture4_Foundations_of_Agent_Harnesses.pdf) · [notebook and code](harness-design-sql-agent/) |
 | | 5. Harness Architectures and Their Evaluation | [slides](lectures/Lecture5_Harness_Architectures_and_Their_Evaluation.pdf) · [notebooks and code](harness-design-symbolic-regression/) |
-| 3. AI safety | upcoming | |
+| 3. AI safety | 6. AI Safety and Alignment | [slides](lectures/Lecture6_AI_Safety_and_Alignment.pdf) |
 | 4. Post-training | upcoming | |
 
 ## Repository layout
